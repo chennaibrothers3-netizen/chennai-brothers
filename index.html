@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Chennai Brothers - AC & Washing Machine Service</title>
+  <style>
+    body { margin: 0; font-family: Arial, sans-serif; background: #f5f7fa; }
+    header { background: #0077b6; color: white; padding: 15px; text-align: center; }
+    nav { background: #023e8a; padding: 10px; text-align: center; }
+    nav a { color: white; margin: 0 15px; text-decoration: none; font-weight: bold; }
+    .hero {
+      padding: 120px 20px;
+      text-align: center;
+      background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('https://res.cloudinary.com/urbanclap/image/upload/t_high_res_template,q_auto:low,f_auto/dpr_2,fl_progressive:steep,q_auto:low,f_auto,c_limit/images/growth/luminosity/1695976153902-bcb609.jpeg') no-repeat center center/cover;
+      color: white;
+    }
+    .hero h1, .hero p { background: rgba(0,0,0,0.5); display: inline-block; padding: 10px; border-radius: 5px; }
+    .btn { display: inline-block; margin: 10px; padding: 12px 25px; background: #0077b6; color: white; text-decoration: none; border-radius: 5px; font-weight: bold; }
+    .whatsapp { background: #25D366; }
+    section { padding: 40px; text-align: center; }
+    .services { display: flex; flex-wrap: wrap; justify-content: center; }
+    .card { background: white; margin: 10px; padding: 20px; width: 260px; border-radius: 10px; box-shadow: 0 2px 5px rgba(0,0,0,0.1); }
+    footer { background: #03045e; color: white; text-align: center; padding: 15px; }
+    .floating-buttons { position: fixed; bottom: 20px; right: 20px; display: flex; flex-direction: column; gap: 10px; }
+    .floating-buttons a { padding: 15px; border-radius: 50px; color: white; text-decoration: none; font-size: 14px; text-align: center; }
+    .call-btn { background: #0077b6; }
+    .wa-btn { background: #25D366; }
+    form { max-width: 420px; margin: auto; display: flex; flex-direction: column; gap: 10px; }
+    input, select, textarea { padding: 10px; border-radius: 5px; border: 1px solid #ccc; }
+    button { padding: 12px; background: #0077b6; color: white; border: none; border-radius: 5px; font-weight: bold; cursor: pointer; }
+    .success { display:none; color: green; margin-top: 10px; }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Chennai Brothers</h1>
+  <p>AC & Washing Machine Service in Chennai</p>
+</header>
+
+<nav>
+  <a href="#home">Home</a>
+  <a href="#services">Services</a>
+  <a href="#about">About</a>
+  <a href="#booking">Booking</a>
+  <a href="#reviews">Reviews</a>
+  <a href="#contact">Contact</a>
+</nav>
+
+<div class="hero" id="home">
+  <h1>Fast & Reliable Home Appliance Service</h1>
+  <p>Doorstep AC & Washing Machine Repair in Chennai</p>
+  <p style="font-size:18px; margin-top:10px;">🔧 Visiting Charge: <b>₹149 Only</b></p>
+  <a class="btn" href="tel:6374334481">📞 Call Now</a>
+  <a class="btn whatsapp" href="https://wa.me/916374334481?text=Hi%20Chennai%20Brothers%2C%20I%20need%20service">💬 WhatsApp</a>
+</div>
+
+<section id="services">
+  <h2>Our Services</h2>
+  <p style="color:#555;">*Visiting charge ₹149 applicable for inspection*</p>
+  <h2>Our Services</h2>
+  <div class="services">
+    <div class="card">
+      <h3>AC Repair</h3>
+      <p>Installation, gas filling, deep cleaning, and repair.</p>
+    </div>
+    <div class="card">
+      <h3>Washing Machine Repair</h3>
+      <p>All brand repair, drum cleaning, motor service.</p>
+    </div>
+  </div>
+</section>
+
+<section id="about">
+  <h2>About Us</h2>
+  <p>Chennai Brothers provides trusted and affordable AC and washing machine services. Experienced technicians, quick response, and doorstep service.</p>
+</section>
+
+<section id="booking">
+  <h2>Book a Service</h2>
+  <p>Click below to book your service easily.</p>
+  <a class="btn" href="https://docs.google.com/forms/d/e/1FAIpQLSfx8UaNSSnsouPrRogsYc1I47dTuILYwB5YTa54OAIhWH60XA/viewform" target="_blank">📋 Book Service Now</a>
+</section>
+
+<section id="reviews">
+  <h2>Customer Reviews</h2>
+  <div class="services">
+    <div class="card"><p>⭐️⭐️⭐️⭐️⭐️<br>Quick AC repair. Very professional!</p></div>
+    <div class="card"><p>⭐️⭐️⭐️⭐️⭐️<br>Affordable and fast service.</p></div>
+    <div class="card"><p>⭐️⭐️⭐️⭐️⭐️<br>Highly recommended in Chennai.</p></div>
+  </div>
+</section>
+
+<section id="contact">
+  <h2>Contact Us</h2>
+  <p>Phone: +91 6374334481</p>
+  <p>Location: Chennai</p>
+</section>
+
+<div class="floating-buttons">
+  <a class="call-btn" href="tel:6374334481">📞 Call</a>
+  <a class="wa-btn" href="https://wa.me/916374334481?text=Hi%20I%20need%20AC%20or%20Washing%20Machine%20service">💬 WhatsApp</a>
+</div>
+
+<footer>
+  <p>© 2026 Chennai Brothers. All rights reserved.</p>
+</footer>
+
+<script>
+  const form = document.getElementById('bookingForm');
+  const successMsg = document.getElementById('successMsg');
+
+  form.addEventListener('submit', function() {
+    successMsg.style.display = 'block';
+    setTimeout(() => {
+      window.open('https://wa.me/916374334481?text=Hi%20I%20just%20booked%20a%20service%20on%20your%20website', '_blank');
+    }, 1500);
+  });
+</script>
+
+</body>
+</html>
